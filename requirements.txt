@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+boto3
+sqlalchemy
+aiomysql
+pydantic
+python-multipart
+aiofiles
+python-dotenv
+ffmpeg-python
+requests
